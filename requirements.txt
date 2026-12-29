@@ -24,3 +24,12 @@ torchvision==0.29.2
 # Visualisierung / Notebooks
 plotly==7.3.0
 ipykernel
+
+# Matching (RoMa selbst mit --no-deps installieren, siehe README)
+einops==0.8.2
+kornia==0.10.0
+loguru==0.8.0
+timm==1.0.32
+
+# Tests
+pytest
