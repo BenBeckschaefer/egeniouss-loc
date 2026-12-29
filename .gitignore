@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Daten & Ergebnisse (zu groß für git)
+data/*
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

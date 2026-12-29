@@ -1,0 +1,26 @@
+# Versionen übernommen aus dem bisherigen venv
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pyyaml            # wird von external/egenioussBench/scripts/eval.py benötigt
+
+# 3D / Geometrie
+open3d==0.20.0
+trimesh==5.2.6
+pyrender==0.1.45
+opencv-python==5.1.0.95
+poselib==2.0.5
+
+# Geodaten
+pyproj==3.8.0
+geopandas==1.2.1
+shapely==2.2.0
+osmnx==2.2.0
+
+# Deep Learning
+torch==2.16.0
+torchvision==0.29.2
+
+# Visualisierung / Notebooks
+plotly==7.3.0
+ipykernel

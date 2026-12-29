@@ -1,0 +1,11 @@
+# Pfade relativ zum Repo-Root
+data_root: data
+mesh_dir: data/mesh
+lod2_dir: data/lod2
+camera_params: data/metadata/camera_parameters.txt
+query_dir: data/query_images
+outputs: outputs
+
+# Offizielles Evaluationsskript (Submodule)
+eval_script: external/egenioussBench/scripts/eval.py
+eval_config: configs/eval_val.yaml
